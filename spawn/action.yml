@@ -136,7 +136,7 @@ runs:
         # all three actions (spawn, queue-add, kill) together to a released
         # `vMAJOR.MINOR` image, which must stay within the server's
         # MinClientVersion.
-        MURMUR_IMAGE: ghcr.io/prassoai/murmur-cli:v319.2@sha256:c4df4033475a70a0186188d4606c0c2ae820e7a8ea6ae002f992ab25b1a08c33
+        MURMUR_IMAGE: ghcr.io/prassoai/murmur-cli:v346.3@sha256:5d270c778285213aed7be7cd7598998a7494ee007650e2c1529376166640add8
         IN_WORKSPACE: ${{ inputs.workspace }}
         IN_SLUG: ${{ inputs.slug }}
         IN_PROMPT: ${{ inputs.prompt }}
