@@ -22,7 +22,7 @@ all present on `ubuntu-latest`.
 
 The image (`ghcr.io/prassoai/murmur-cli`) is a **public** GHCR package, so the
 `docker run` pulls with no auth. Each action pins the image by digest to a
-released CLI build (currently `v319.2`), so an action ref always runs the same
+released CLI build (currently `v346.3`), so an action ref always runs the same
 CLI. A new action release bumps the pin in all three actions together.
 
 ## Auth
